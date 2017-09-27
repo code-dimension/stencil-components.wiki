@@ -2,5 +2,5 @@
 
 Component list:
 
-- [Chip]()
-- [Tabs]()
+- [Chip](https://github.com/CodeDimension/stencil-components/wiki/Chips)
+- [Tabs](https://github.com/CodeDimension/stencil-components/wiki/Tabs)
