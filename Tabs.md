@@ -1,5 +1,3 @@
-# Tabs
-
 Component useful to show a content when a tab is selected.
 
 selector: `stc-tabs`
